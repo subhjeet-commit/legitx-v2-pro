@@ -256,7 +256,7 @@ Review third-party terms before redistributing bundled fonts, icons, the Interce
 ## GitHub protection and release hygiene
 
 - Keep the default branch protected with pull requests, required checks, and restricted force-push/deletion permissions.
-- Enable secret scanning, push protection, Dependabot alerts, and dependency review on the GitHub repository.
+- Keep secret scanning and push protection enabled, and review dependency updates manually before merging them.
 - Build releases from a clean checkout, publish SHA-256 checksums, and record the exact commit and configuration used.
 - Do not commit `.env` files, Firebase service-account JSON, OAuth secrets, signing keys, or local `publish/` output.
 - Report suspected vulnerabilities privately using [SECURITY.md](SECURITY.md), not through a public issue with exploit details.
